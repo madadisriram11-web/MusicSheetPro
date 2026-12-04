@@ -10,6 +10,9 @@ OnShape Link: https://cad.onshape.com/documents/122d626f47a329325f7ea07c/w/ea057
 <img width="1137" height="853" alt="image" src="https://github.com/user-attachments/assets/8540da1f-d2d8-4136-b493-df39a2b96c11" />
 (materials)
 
+<img width="967" height="541" alt="image" src="https://github.com/user-attachments/assets/6ef548ba-a388-480c-a8a5-d710f0c4e8af" />
+(schematic)
+
 | Part | Cost | Link |
 | -- | -- | -- |
 | Display | 2.91 | https://www.aliexpress.com/item/3256802274128113.html?spm=a2g0o.cart.0.0.3a0f38daW1eaQs&mp=1&pdp_npi=6%40dis%21USD%21USD%202.91%21USD%201.09%21%21USD%201.09%21%21%21%4021032e4e17929543896077469e0f33%2112000034535038345%21ct%21US%218335656895%21%211%210%21&_gl=1*15i2033*_gcl_aw*R0NMLjE3OTI1NDc0MTUuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb0tsRFM4bVpmOGwxV2ZSdjlUZnB0TlgxVVhyYmhIaHE2LUthR0xkMHNRODBhNWFjakZmMXF4b0N5dFFRQXZEX0J3RQ..*_gcl_dc*R0NMLjE3OTI1NDc0MTUuQ2p3S0NBandvdHpXQmhCRkVpd0ExSmhQb0tsRFM4bVpmOGwxV2ZSdjlUZnB0TlgxVVhyYmhIaHE2LUthR0xkMHNRODBhNWFjakZmMXF4b0N5dFFRQXZEX0J3RQ..*_gcl_au*NDQ2OTgwMTk3LjE3OTE1MDk0ODI.*_ga*MTcwNTgwODM1OS4xNzkyMzczMjg2*_ga_VED1YSGNC7*czE3OTI5NTQzODckbzEzJGcxJHQxNzkyOTU0Mzk0JGo1MyRsMCRoMA.. |
