@@ -1,4 +1,4 @@
-<img width="1493" height="712" alt="image" src="https://github.com/user-attachments/assets/d35c177b-62fc-4634-833c-a21ed40e1a5e" /># MusicSheetPro
+# MusicSheetPro
 A "music box" that reads sheet music files sent to it and helps the violinist follow along
 Basically, my project takes a MIDI file, reads it, and downloads it.
 Then, when the user plays the file, it will show them the notes and beats and allow them to change the BPM
